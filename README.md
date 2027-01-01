@@ -110,7 +110,7 @@ you can just copy the existing example file and change it to your liking.
 
 ### Custom CSS
 
-To change the default settings for the terminal interface, set the `customCSS` paramter in [config.yml](config.yml) and edit [/static/style.css](/static/style.css) to fit your style.
+To change the default settings for the terminal interface, set the `customCSS` parameter in [config.yml](config.yml) and edit [/static/style.css](/static/style.css) to fit your style.
 
 You can change:
 + Background Color
